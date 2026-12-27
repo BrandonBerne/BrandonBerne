@@ -23,9 +23,11 @@ I have 15+ years of experience bridging production engineering, cloud infrastruc
 
 ### Featured Projects
 
-* **[maberne-invoicer](https://github.com/BrandonBerne/maberne-invoicer)** — Dockerized FastAPI invoicing web application featuring SQLite storage, sequential annual numbering, local LLM receipt vision, WhatsApp allowlists, and SMTP email delivery.
-* **[job-scanner](https://github.com/BrandonBerne/job-scanner)** — Automated Python job-market telemetry pipeline integrating LM Studio and Ollama to scrape, deduplicate, and score roles across multiple sources into an HTML dashboard.
-* **[backup-analyst](https://github.com/BrandonBerne/backup-analyst)** — Automated Windows multi-tier backup health triage system combining Robocopy, DiskPart, PowerShell, and local LLM log analysis.
+- **[maberne-invoicer](https://github.com/BrandonBerne/maberne-invoicer)** ![Tests](https://github.com/BrandonBerne/maberne-invoicer/actions/workflows/tests.yml/badge.svg) — Dockerized FastAPI invoicing web application featuring SQLite storage, sequential annual numbering, local LLM receipt vision, WhatsApp allowlists, and SMTP email delivery.
+- **[job-scanner](https://github.com/BrandonBerne/job-scanner)** ![Tests](https://github.com/BrandonBerne/job-scanner/actions/workflows/tests.yml/badge.svg) — Automated Python job-market telemetry pipeline integrating LM Studio and Ollama to scrape, deduplicate, and score roles across multiple sources into an HTML dashboard.
+- **[backup-analyst](https://github.com/BrandonBerne/backup-analyst)** ![Tests](https://github.com/BrandonBerne/backup-analyst/actions/workflows/tests.yml/badge.svg) — Automated Windows multi-tier backup health triage system combining Robocopy, DiskPart, PowerShell, and local LLM log analysis.
+- **[log-triage-ai](https://github.com/BrandonBerne/log-triage-ai)** ![Tests](https://github.com/BrandonBerne/log-triage-ai/actions/workflows/tests.yml/badge.svg) — Local AI log triage utility with regex PII scrubbing and automated root-cause summarization.
+- **[postmortem-ai](https://github.com/BrandonBerne/postmortem-ai)** ![Tests](https://github.com/BrandonBerne/postmortem-ai/actions/workflows/tests.yml/badge.svg) — Local AI incident postmortem and runbook generator with regex PII scrubbing, CLI, SQLite history, and FastAPI.
 
 ---
 
